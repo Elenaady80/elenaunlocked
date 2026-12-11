@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elena Ady — Artist &amp; Student</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    :root {
+      --pink-bg: #fff0f5;
+      --pink-accent: #d63384;
+      --pink-dark: #4a154b;
+    }
+    body {
+      background-color: var(--pink-bg);
+      color: var(--pink-dark);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .navbar {
+      background-color: #f48fb1;
+    }
+    .navbar-brand, .nav-link {
+      color: #ffffff !important;
+      font-weight: 600;
+    }
+    .nav-link:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: linear-gradient(135deg, #f8bbd0 0%, #fce4ec 100%);
+      padding: 4rem 1rem;
+      border-bottom: 3px solid #f48fb1;
+    }
+    .btn-pink {
+      background-color: var(--pink-accent);
+      color: #fff;
+      border: none;
+    }
+    .btn-pink:hover {
+      background-color: #b02a6b;
+      color: #fff;
+    }
+    .section-title {
+      color: var(--pink-accent);
+      border-bottom: 2px solid #f48fb1;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+    }
+    .card {
+      border: 1px solid #f8bbd0;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(214, 51, 132, 0.08);
+    }
+    footer {
+      background-color: #f48fb1;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-palette-fill"></i> Elena Ady</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Résumé</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Connect</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero text-center" id="about">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Elena Ady</h1>
+      <p class="lead fw-semibold" style="color: #880e4f;">College Student &amp; Artist | Brigham Young University</p>
+      <p class="mx-auto" style="max-width: 650px;">
+        I am an Art major with a Business minor at BYU in Provo, Utah. I love creating art, making food I enjoy, and sharing both with others through hard work, creativity, and teamwork.
+      </p>
+      <a href="#resume" class="btn btn-pink btn-lg mt-2"><i class="bi bi-file-earmark-person"></i> View My Résumé</a>
+    </div>
+  </header>
+
+  <!-- Résumé Section (HTML) -->
+  <main class="container my-5" id="resume">
+    <h2 class="section-title text-center">Résumé</h2>
+
+    <div class="row g-4">
+      <!-- Education -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4 class="fw-bold" style="color: var(--pink-accent);"><i class="bi bi-mortarboard-fill"></i> Education</h4>
+          <hr />
+          <h5 class="mb-1">Brigham Young University — Provo, UT</h5>
+          <p class="text-muted mb-2">B.A. / B.F.A. in Art | Minor in Business | Expected 2029</p>
+          <h5 class="mb-1 mt-3">High School Diploma</h5>
+          <p class="text-muted mb-1">Graduated with a 3.8 GPA</p>
+        </div>
+      </div>
+
+      <!-- Work Experience -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4 class="fw-bold" style="color: var(--pink-accent);"><i class="bi bi-briefcase-fill"></i> Work Experience</h4>
+          <hr />
+          <h5 class="mb-1">BYU Creamery on 9th</h5>
+          <p class="text-muted mb-1">Team Member — Provo, UT</p>
+          <ul>
+            <li>Delivered friendly customer service and maintained strict food safety standards to create a welcoming environment.</li>
+          </ul>
+          <h5 class="mb-1 mt-3">Mo' Bettahs</h5>
+          <p class="text-muted mb-1">Team Member</p>
+          <ul>
+            <li>Worked in fast-paced food service, collaborating with teammates to serve guests quickly and safely.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4 class="fw-bold" style="color: var(--pink-accent);"><i class="bi bi-brush-fill"></i> Skills</h4>
+          <hr />
+          <ul>
+            <li><strong>Art &amp; Culinary:</strong> Painting, Sculpting, Drawing, Cooking, Baking</li>
+            <li><strong>Workplace:</strong> Customer Service, Food Safety, Time Management, Communication</li>
+            <li><strong>Personal Strengths:</strong> Hard Worker, Responsible, Teachable</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Leadership & Honors -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4 class="fw-bold" style="color: var(--pink-accent);"><i class="bi bi-award-fill"></i> Leadership &amp; Honors</h4>
+          <hr />
+          <ul>
+            <li><strong>Utah State Board of Education:</strong> Student Advisory Council Member</li>
+            <li><strong>Competitive Volleyball:</strong> High school varsity/club athlete; competed at Nationals</li>
+            <li><strong>Academic Honor:</strong> 3.8 High School GPA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Contact / Socials -->
+  <section class="container text-center my-5" id="contact">
+    <h2 class="section-title">Connect With Me</h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="https://www.linkedin.com" target="_blank" class="btn btn-pink"><i class="bi bi-linkedin"></i> LinkedIn</a>
+      <a href="https://github.com" target="_blank" class="btn btn-pink"><i class="bi bi-github"></i> GitHub</a>
+    </div>
+  </section>
+
+  <footer class="text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2026 Elena Ady | Provo, Utah</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
